@@ -1,0 +1,279 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #fdfdfd;
+  color: #222;
+  line-height: 1.6;
+  background-color: #ffffff;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 60px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.navbar .logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 18px;
+}
+.navbar .logo i {
+  font-size: 28px;
+  color: #ff0055;
+}
+.navbar nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #444;
+  font-weight: 500;
+}
+.btn-primary {
+  background: #ff0055;
+  color: #fff;
+  padding: 12px 22px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.btn-primary:hover { background: #e6004c; }
+.btn-secondary {
+  background: transparent;
+  border: 2px solid #ff0055;
+  color: #ff0055;
+  padding: 12px 22px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.btn-secondary:hover { background: #ff0055; color: #fff; }
+
+/* HERO */
+.hero {
+  background: linear-gradient(135deg, #ffe0eb, #ffffff);
+  padding: 80px 60px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Big ellipse (lighter outer glow) */
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 650px;
+  height: 650px;
+  border-radius: 50%;
+  background: #ff0055;
+  opacity: 0.04;   /* faint outer */
+  top: 58%;
+  right: 140px;
+  transform: translateY(-50%);
+  z-index: 0;
+}
+
+/* Smaller ellipse (slightly stronger) */
+.hero::after {
+  content: "";
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  background: #ff0055;
+  opacity: 0.1;   /* stronger fill */
+  top: 58%;
+  right: 220px;
+  transform: translateY(-50%);
+  z-index: 0;
+}
+
+
+
+.hero-content {
+  position: relative;
+  z-index: 1; /* keep text above ellipses */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+
+.hero-text {
+  max-width: 650px;
+  text-align: left;
+}
+
+/* Main Headline Styling */
+.hero-text h1 {
+  font-size: clamp(2.5rem, 6vw, 4.5rem); /* Responsive font size */
+  line-height: 1.2;
+  margin-bottom: 30px;
+  font-weight: 900;
+  color: #1a1a1a;
+}
+
+/* Styling for the red text and custom curved underline */
+.hero-text .highlight {
+  color: #E62E5C;
+  position: relative;
+  padding-bottom: 20px; /* Creates space for the underline graphic */
+
+  /* The SVG for the curved underline, directly embedded */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 12'%3E%3Cpath d='M 0 6 Q 50 0 100 6' stroke='%23E62E5C' fill='none' stroke-width='2' stroke-linecap='round'/%3E%3Cpath d='M 0 10 Q 50 4 100 10' stroke='%23E62E5C' fill='none' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+
+  /* Position and size the underline */
+  background-repeat: no-repeat;
+  background-size: 90% 50px;
+  background-position: bottom left;
+}
+
+/* Paragraph Styling */
+.hero-text p {
+  font-size: 16px;
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+.hero-buttons a { margin-right: 15px; }
+
+.hero-visual {
+  flex: 1;
+  position: relative;
+  text-align: center;
+}
+.hero-visual img {
+  height: 800px;
+  width: 600px;
+  border-radius: 14px;
+}
+
+/* BADGES */
+.badge {
+  position: absolute;
+  background: #fff;
+  padding: 14px 18px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.rating-card {
+  top: 55%;
+  left: -1px;
+}
+.rating-card h3{
+  font-size: 3rem; /* big number */
+  margin: 0;
+  color: rgb(50, 167, 171);
+}
+.rating-card i { color: #ffc107; }
+.clients-card {
+  bottom: 3%;
+  right: 15%;
+  text-align: center;
+}
+.clients-card i {
+  font-size: 3rem;
+  color: #ff0055;
+}
+
+
+
+/* SERVICES */
+.services {
+  text-align: center;
+  padding: 80px 60px;
+  background: #fff;
+  position: relative;
+}
+
+.section-header {
+  margin-bottom: 60px;
+}
+
+.section-header .tag {
+  display: inline-block;
+  background: #ffe5eb;
+  color: #ff0055f5;
+  font-weight: 500;
+  padding: 6px 18px;
+  border-radius: 5px;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.section-header h2 {
+  max-width: 850px;
+  margin: 0 auto;
+  font-size: 22px;
+  font-weight: 600;
+  color: #111;
+  line-height: 1.5;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.card {
+  background: #f9f9f9;
+  padding: 30px 25px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+}
+
+.icon {
+  font-size: 42px;
+  color: #ff0055;
+  margin-bottom: 18px;
+}
+
+.card h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #222;
+}
+
+.card p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+
+
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .hero-content { flex-direction: column; text-align: center; }
+  .hero-visual img { max-width: 320px; }
+  .rating-card { left: 10%; top: 10%; }
+  .clients-card { right: 10%; bottom: 10%; }
+  .service-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .service-grid { grid-template-columns: 1fr; }
+  .hero { padding: 40px 20px; }
+  .hero-buttons a { display: block; margin: 10px auto; }
+}
